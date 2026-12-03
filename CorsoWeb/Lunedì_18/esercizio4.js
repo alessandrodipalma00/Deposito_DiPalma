@@ -42,7 +42,7 @@ for (let i = 0; i < numeri.length; i++) {
 // Se il valore non è numerico
 if (isNaN(numeri[i])) {
 
-console.log(nuemri[i] + " NON è un numero");
+console.log(numeri[i] + " NON è un numero");
 
 } else {
 
